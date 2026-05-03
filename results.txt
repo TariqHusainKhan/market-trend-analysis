@@ -1,0 +1,55 @@
+============================================================
+  Market Intelligence & Trend Analysis Engine — Results
+  Dataset : Google Trends (workout keywords, 2018–2023)
+  Scope   : Global + geo-level (20+ countries)
+============================================================
+
+── Q1 — Global Peak Year for 'workout' Searches ─────────
+  Peak month : 2020-04
+  year_str   : "2020"
+
+  Insight: April 2020 = first global COVID lockdown month.
+  Gyms worldwide closed overnight → massive spike in online
+  fitness search behaviour. Interest index hit 100 (max).
+
+── Q2 — Keyword Popularity ──────────────────────────────
+  COVID peak (2020–2021) : "home workout"
+  Current most popular   : "gym workout"
+
+  Insight: During lockdowns, 'home workout' dominated as
+  people sought at-home alternatives. Post-reopening,
+  'gym workout' reclaimed the top spot — but 'home workout'
+  retains a permanently higher baseline than pre-COVID,
+  suggesting a structural shift in consumer behaviour.
+
+── Q3 — Top Country: US / Australia / Japan ─────────────
+  top_country : "United States"
+
+  Insight: The US leads significantly in absolute search
+  volume for fitness-related keywords. Australia ranks
+  second; Japan shows considerably lower interest,
+  suggesting cultural differences in gym/workout culture.
+
+── Q4 — Home Workout Expansion: Philippines or Malaysia ──
+  home_workout_geo : "Philippines"
+
+  Insight: The Philippines outperforms Malaysia in home
+  workout search interest, making it the stronger candidate
+  for a virtual home workout product launch in Southeast Asia.
+
+── Seasonal Decomposition Findings ──────────────────────
+  Trend     : Strong upward spike in 2020, gradual decline
+              post-lockdown, stabilising above pre-COVID baseline
+  Seasonality: Annual cycle — January peaks (New Year
+              resolutions), summer dip, October mini-peak
+  Residual  : COVID period (Mar–Jun 2020) is a clear anomaly
+              that exceeds seasonal and trend components
+
+── Strategic Recommendations for Client ─────────────────
+  1. Target January campaign window (peak seasonal demand)
+  2. Maintain home workout content — post-COVID floor is
+     permanently higher than 2018–2019 levels
+  3. Prioritise US and Philippines for digital fitness launch
+  4. Consider hybrid gym+home offering — both keywords now
+     show sustained interest simultaneously
+============================================================
